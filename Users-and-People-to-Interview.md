@@ -1,0 +1,3 @@
+- Olena Mitovska: Confirm the current resource list and policies
+- Stephanie Hazlitt: Review of [Metrics](https://www.notion.so/buttoninc/839a4c1f1f1d40c3b79845ce1e1bc0b0?v=fce09293d29d4f4283a096c9297cfb49) and prioritization
+- Jason C. Leach: Confirm the `contributing` and `deployment` processes on [repomountie](https://github.com/bcgov/repomountie)
